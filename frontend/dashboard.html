@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Management Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <h1>Loan Management Dashboard</h1>
+
+    <div id="user-info">
+        <strong>User:</strong> <span id="username">Guest</span><br/>
+        <strong>Role:</strong> <span id="userrole">N/A</span>
+    </div>
+
+    <hr />
+
+    <h2>Loan Offers / Applications</h2>
+    <div id="loan-list">
+        <!-- Loan entries will load here -->
+    </div>
+
+    <hr />
+
+    <h2>Create New Loan Offer</h2>
+    <form id="loanForm">
+        <label>Borrower ID: <input type="text" id="borrowerId" required /></label><br/>
+        <label>Amount: <input type="number" id="amount" required /></label><br/>
+        <label>Interest Rate (%): <input type="number" step="0.01" id="interestRate" required /></label><br/>
+        <label>Term (months): <input type="number" id="termMonths" required /></label><br/>
+        <button type="submit">Create Loan</button>
+    </form>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
